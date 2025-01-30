@@ -6,7 +6,7 @@
 <p><b>RiMusic does not collect any data.</b></p>
 </div>
 
-# IMPORTANT
+# ❗ IMPORTANT
 
 Since `January 5th 2025`, this project is split into 2 parts, **_upstream_** and **_improvised_**.
 
@@ -107,7 +107,7 @@ letting me port some (or most) of new changes to legacy _kbuild_ flavor.
 - **Vietnamese:** thanks to [teaminh](https://crowdin.com/profile/teaminh)
 
 ## 📲 Installation
-[<img src="./assets/images/getItGithub.png" alt="GitHub" height="80">](https://github.com/knighthat/RiMusic/releases/tag/weekly-kbuild)
+[<img src="/knighthat/RiMusic/blob/kbuild/assets/images/getItGithub.png" alt="GitHub" height="80">](https://github.com/knighthat/RiMusic/releases/tag/weekly-kbuild)
 
 ## ❓ FAQs
 - See [Wiki page FAQs](https://github.com/fast4x/RiMusic/wiki/FAQs)
@@ -469,7 +469,7 @@ letting me port some (or most) of new changes to legacy _kbuild_ flavor.
 - [**HypnoticCanvas**](https://mikepenz.github.io/HypnoticCanvas/): A shader modifier for Compose Multiplatform / Jetpack Compose
 
 
-## ❗ Disclaimer
+## ⚠️ Disclaimer
 This project and its contents are not affiliated with, funded, authorized, endorsed by, or in any way associated with YouTube, Google LLC or any of its affiliates and subsidiaries.
 
 Any trademark, service mark, trade name, or other intellectual property rights used in this project are owned by the respective owners.
