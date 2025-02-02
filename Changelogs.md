@@ -52,6 +52,8 @@
 
 - "minified" version is introduced
 
+---
+
 # October 31st 2024
 
 - Special characters are now searchable
