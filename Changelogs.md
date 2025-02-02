@@ -1,3 +1,12 @@
+# Januray 31st 2025
+
+- Fix uneven padding of SongItem in **Songs** tab
+- Fix drag anchor didn't show up in playlist songs
+
+# January 30th 2025
+
+- Most SongItem are stripped to needed components. Expect performance boost
+
 # January 28th 2025
 
 - OnDevice tab is temporarily disabled due to performance issue
@@ -12,6 +21,8 @@
 # January 20th 2025
 
 - Reduce load time on shuffle
+
+---
 
 # December 26th 2024
 
