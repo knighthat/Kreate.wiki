@@ -1,3 +1,49 @@
+# February 22nd 2025
+
+- "Go to album" and "Go to artist" is now fetch from the internet if not available locally
+
+# February 21st 2025
+
+- Additional strings related to new dialog
+
+# February 20th 2025
+
+- New text input dialog system (with advanced error checking)
+
+# February 18th 2025
+
+- Darken background when modern queue is open
+- Queue songs count is now visible again
+
+# February 17th 2025
+
+- New song item in search results
+
+# February 16th 2025
+
+- Song's menu rework with new features:
+  1. "Go to album" button (only for stored albums)
+  2. "Go to artist" button (only for stored artists)
+  3. "Change title" and "Change authors" buttons
+
+# February 14th 2025
+
+- Show "--/--" when duration of song is unknown
+
+# February 13th 2025
+
+- Visual of Songs, Artists, Albums, and Playlists are reverted to upstream
+- Fixed reset cache dialog didn't show up
+- Added more strings related to reset cache and locator
+
+# February 5th 2025
+
+- Reset cache button on Improvised flavor
+
+# February 3rd 2025
+
+- Fixed search in LocalPlaylistSongs
+
 # Januray 31st 2025
 
 - Fix uneven padding of SongItem in **Songs** tab
