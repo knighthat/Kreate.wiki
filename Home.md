@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/design/latest/app_logo.svg" width="300" height="100" />    
+  <img src="/knighthat/RiMusic/raw/kbuild/assets/design/latest/app_logo.svg" width="300" height="100" />    
   <p><b>RiMusic</b> is a <b>multilingual</b> Android application for streaming music from YouTube Music.</p>
   <p>It began as an <b>extension</b> of <b>ViMusic</b>, then acquired its own identity.</p>
 <p><b>It allows the user to customize it at will.</b></p>
@@ -53,12 +53,12 @@ letting me port some (or most) of new changes to legacy _kbuild_ flavor.
 
 ## 📷 Screenshots
 <div align="center">
-  <img src="./fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg" width="15%" />
-  <img src="./fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg" width="15%" />
-  <img src="./fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg" width="15%" />
-  <img src="./fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg" width="15%" />
-  <img src="./fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg" width="15%" />
-  <img src="./fastlane/metadata/android/en-US/images/phoneScreenshots/6.jpg" width="15%" />
+  <img src="//knighthat/RiMusic/blob/kbuild/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg" width="15%" />
+  <img src="/knighthat/RiMusic/blob/kbuild/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg" width="15%" />
+  <img src="/knighthat/RiMusic/blob/kbuild/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg" width="15%" />
+  <img src="/knighthat/RiMusic/blob/kbuild/fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg" width="15%" />
+  <img src="/knighthat/RiMusic/blob/kbuild/fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg" width="15%" />
+  <img src="/knighthat/RiMusic/blob/kbuild/fastlane/metadata/android/en-US/images/phoneScreenshots/6.jpg" width="15%" />
 </div>
 
 ## 🌐 Languages available
