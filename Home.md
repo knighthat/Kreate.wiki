@@ -1,9 +1,8 @@
 <div align="center">
-  <img src="/knighthat/RiMusic/raw/kbuild/assets/design/latest/app_logo.svg" width="300" height="100" />    
-  <p><b>RiMusic</b> is a <b>multilingual</b> Android application for streaming music from YouTube Music.</p>
-  <p>It began as an <b>extension</b> of <b>ViMusic</b>, then acquired its own identity.</p>
-<p><b>It allows the user to customize it at will.</b></p>
-<p><b>RiMusic does not collect any data.</b></p>
+  <img alt="project's banner" src="/knighthat/Kreate/raw/kbuild/assets/design/latest/app_banner.svg" width="250" height="100" />    
+  <p>
+    <b>Kreate</b> is a <a href="https://github.com/fast4x/RiMusic">RiMusic</a> folk with performance in mind
+  </p>
 </div>
 
 # ❗ IMPORTANT
@@ -29,9 +28,6 @@ changes happen in the upstream branch.
 Therefore, **_improvised_** flavor is introduced. This will help me keep track of upstream branch while
 letting me port some (or most) of new changes to legacy _kbuild_ flavor.
 
-## 📲 BE CAREFUL!
-## RiMusic is not present on Google Play Store, do not search and download RiMusic on Google Play Store because they are fake clones to steal your money and personal information.
-
 ## ✨ Features
 - **Multilingual:** English, Italian, German, Russian, French, Spanish, Czech, Turkish, Romanian and more. Contributions for other languages are welcome
 - UI Mode, swtich from RiMusic to classic ViMusic style, viceversa
@@ -53,12 +49,9 @@ letting me port some (or most) of new changes to legacy _kbuild_ flavor.
 
 ## 📷 Screenshots
 <div align="center">
-  <img src="//knighthat/RiMusic/blob/kbuild/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg" width="15%" />
-  <img src="/knighthat/RiMusic/blob/kbuild/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg" width="15%" />
-  <img src="/knighthat/RiMusic/blob/kbuild/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg" width="15%" />
-  <img src="/knighthat/RiMusic/blob/kbuild/fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg" width="15%" />
-  <img src="/knighthat/RiMusic/blob/kbuild/fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg" width="15%" />
-  <img src="/knighthat/RiMusic/blob/kbuild/fastlane/metadata/android/en-US/images/phoneScreenshots/6.jpg" width="15%" />
+  <img alt="screenshot 1" src="/knighthat/Kreate/raw/kbuild/assets/screenshots/1.webp" width="20%" />
+  <img alt="screenshot 2" src="/knighthat/Kreate/raw/kbuild/assets/screenshots/2.webp" width="20%" />
+  <img alt="screenshot 3" src="/knighthat/Kreate/raw/kbuild/assets/screenshots/3.webp" width="20%" />
 </div>
 
 ## 🌐 Languages available
@@ -112,9 +105,6 @@ letting me port some (or most) of new changes to legacy _kbuild_ flavor.
 ## 📲 Installation
 [<img src="./assets/images/getItGithub.png" alt="GitHub" height="80">](https://github.com/knighthat/RiMusic/releases/tag/weekly-kbuild)
 
-## ❓ FAQs
-- See [Wiki page FAQs](https://github.com/fast4x/RiMusic/wiki/FAQs)
-
 ## 🤝 Contributing
 **Pull requests are welcome**
 - If you want:
@@ -123,7 +113,8 @@ letting me port some (or most) of new changes to legacy _kbuild_ flavor.
 
 
 ### 🔤 Translations
-- Go to [Crowdin](https://crowdin.com/project/rimusic/invite?h=73f0e6b64be1c64a8aebd467d286cf851925330), help with the translations.
+
+> Currently unavailable!
 
 ### 🤝 **Developer / Designer that contribute:**
 
@@ -456,6 +447,7 @@ letting me port some (or most) of new changes to legacy _kbuild_ flavor.
 
 ## 🫂 Acknowledgements
 - [**ViMusic**](https://github.com/vfsfitvnm/ViMusic)
+- [**RiMusic** - Original](https://github.com/fast4x/RiMusic)
 - **RiMusic current Logo Design from** [jaimtres](https://github.com/jaimtres)
 - **RiMusic previous Logo, many current icons from** [@ikanakova](https://github.com/ikanakova)
 - **RiMusic Website, other features from** [JZITNIK-github](https://github.com/JZITNIK-github), [martkol](https://github.com/martkol)
@@ -470,6 +462,9 @@ letting me port some (or most) of new changes to legacy _kbuild_ flavor.
 
 
 ## ⚠️ Disclaimer
-This project, its contents are not affiliated with, funded, authorized, endorsed by, or in any way associated with YouTube, Google LLC or any of its affiliates, subsidiaries.
+
+This project is built on top of [RiMusic](https://github.com/fast4x/RiMusic) but has no relation to the original author.
+Furthermore, its contents are not affiliated with, funded, authorized, endorsed by, or in any way associated with YouTube, 
+Google LLC or any of its affiliates, subsidiaries.
 
 Any trademark, service mark, trade name, or other intellectual property rights used in this project are owned by the respective owners.
