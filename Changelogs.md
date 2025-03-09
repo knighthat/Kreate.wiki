@@ -1,6 +1,40 @@
+# March 4th 2025
+
+- Convert old toasts to new toast
+
+# March 3rd 2025
+
+- New icons
+- New app name
+
+# March 2nd 2025
+
+- Texts of button in menu scroll if overflowed. Can be disabled in settings
+
+# February 27th 2025
+
+- New image cache system.
+  > Image cached once and reused properly at multiple places. Others are on the way
+- Artist's screen reworked
+
+# February 26th 2025
+
+- New button in Song menu - Export cache
+  > Allows you to convert cached songs into audio files
+
+# February 25th 2025
+
+- New button in song menu - Reset
+  > Supports resetting title, authors, total time played, thumbnail, and cache
+
+# February 24th 2025
+
+- On-device songs is now available (folders are still under construction)
+
 # February 22nd 2025
 
 - "Go to album" and "Go to artist" is now fetch from the internet if not available locally
+- New toast appearance (different colors & icons) 
 
 # February 21st 2025
 
