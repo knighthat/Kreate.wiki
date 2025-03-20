@@ -1,3 +1,26 @@
+# March 14th 2025
+
+- Implement new image cache system to mini player
+- Dependencies 
+- Introduce v1.0.0
+
+# March 13th 2025
+
+- Fixed download cache has infinite storage
+- App is now under new id `me.knighthat.kreate`
+
+# March 9th 2025
+
+- App officially renamed to **Kreate**
+- Restart prompt is redesigned
+- Export dialog database has new appearance
+- Import/Export settings
+- Fixed dialog size on bigger screens
+
+# March 5th 2025
+
+- New app designs (icons, banner, etc.)
+
 # March 4th 2025
 
 - Convert old toasts to new toast
