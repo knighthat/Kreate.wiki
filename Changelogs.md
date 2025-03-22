@@ -1,3 +1,19 @@
+# March 22nd 2025
+
+- Slight rework on `History` tab
+  > Data is now present more accurately
+
+# March 17th - 21st 2025
+
+- Introduce new database calls
+- Tasks related to database are improved
+
+# March 16th 2025
+
+- Fixed cache location text - it was swapped
+- "Go to album" & "Go to artist" received improvements with caching
+- Album screen adopts new API - displays more and accurate stuff
+
 # March 14th 2025
 
 - Implement new image cache system to mini player
