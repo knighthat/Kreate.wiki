@@ -1,60 +1,63 @@
 <div align="center">
-  <img alt="project's banner" src="/knighthat/Kreate/raw/kbuild/assets/design/latest/app_banner.svg" width="250" height="100" />    
+  <img alt="project's banner" src="/knighthat/Kreate/raw/main/assets/design/app_banner.png" width="250px" />    
   <p>
     <b>Kreate</b> is a <a href="https://github.com/fast4x/RiMusic">RiMusic</a> folk with performance in mind
   </p>
 </div>
 
+
 # ❗ IMPORTANT
 
-Since `January 5th 2025`, this project is split into 2 parts, **_upstream_** and **_improvised_**.
+> Updated March 14 2025
 
-### ⇄ What's the different
+The app is now officially released under new ID. Therefore, fresh installation is required.
 
-| Upstream               | Improvised                   |
-|------------------------|------------------------------|
-| Bleeding-edge features | Optimized for performance    |
-| Contains minor changes | Contains significant changes |
-| Fast to deliver        | Takes a while to implement   |
+Fortunately, @knighthat has introduced migration system to help you transfer data from old Kreate
+to new app effortlessly.
 
-## 📖 What is KBuild
+For more details, check out [this article](https://kreate.knighthat.me/usr/how-to-migrate).
 
-KBuild started as an unstable branch of RiMusic with changes made before pushing to upstream branch.
 
-After some time, changes are too many to be able to merge into upstream, causing diversion between
-branches. This is extremely hard to maintain since I (most likely) have to re-write changes if there's some major
-changes happen in the upstream branch. 
+# ✨ Features
 
-Therefore, **_improvised_** flavor is introduced. This will help me keep track of upstream branch while
-letting me port some (or most) of new changes to legacy _kbuild_ flavor.
-
-## ✨ Features
 - **Multilingual:** English, Italian, German, Russian, French, Spanish, Czech, Turkish, Romanian and more. Contributions for other languages are welcome
-- UI Mode, swtich from RiMusic to classic ViMusic style, viceversa
+- Friendly designs
+- UI Mode, switch from RiMusic to classic ViMusic style, and vice versa.
 - Auto cache songs for offline playback with a custom cache size
 - Download songs or entire playlists for offline playback (not cache) 
 - Background playback
 - Listening statistics
 - Audio visualizer on player with many type of effects.
-  - THIS FEATURE REQUIRES MIC PERMISSION, ONLY AVAILABLE IF ACTIVATED FROM SETTINGS. [Full list of permissions](https://github.com/fast4x/RiMusic/wiki/FAQs#what-permissions-are-used)
+  > THIS FEATURE REQUIRES MIC PERMISSION, ONLY AVAILABLE IF ACTIVATED FROM SETTINGS. Full list of permissions (available soon)
 - News, mood, musical genres, new albums from favourite artists
-- Import/Export online, RiMusic playlists, can share with friend all RiMusic playlists
+- Import/Export online, RiMusic playlists, can be shared with friends
 - Fetch, display, edit, translate synchronized, or not, songs lyrics
 - Customizable themes
 - Sleep timer with customizable time
 - Audio control: volume app, device, playback speed, pitch, normalization, skip silence
-- Android Auto, Android TV, YT Video support
+- Support for Android Auto, Android TV, and YouTube video
 - Widgets (experimental)
 - Check for Updates, which can be enabled or disabled in settings
+- Export cached/downloaded media
+- Export settings
+- Weekly update
+- Plays music even with no internet connection 
 
-## 📷 Screenshots
+
+# 📷 Screenshots
+
 <div align="center">
-  <img alt="screenshot 1" src="/knighthat/Kreate/raw/kbuild/assets/screenshots/1.webp" width="20%" />
-  <img alt="screenshot 2" src="/knighthat/Kreate/raw/kbuild/assets/screenshots/2.webp" width="20%" />
-  <img alt="screenshot 3" src="/knighthat/Kreate/raw/kbuild/assets/screenshots/3.webp" width="20%" />
+  <img alt="screenshot 1" src="./fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" />
+  <img alt="screenshot 1" src="./fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" />
+  <img alt="screenshot 1" src="./fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" />
+  <img alt="screenshot 1" src="./fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" />
+  <img alt="screenshot 1" src="./fastlane/metadata/android/en-US/images/phoneScreenshots/5.png" />
+  <img alt="screenshot 1" src="./fastlane/metadata/android/en-US/images/phoneScreenshots/6.png" />
 </div>
 
-## 🌐 Languages available
+
+# 🌐 Supported languages
+
 - **Afrikaans** thanks to [HelloZebra1133](https://crowdin.com/profile/HelloZebra1133)
 - **Arabic:** thanks to [ABS zarzis](https://crowdin.com/profile/abszar), [Ahmad Al Juwaisri](https://crowdin.com/profile/juwaisri)
 - **Azerbaijani** thanks to [Nizami Səmidov](https://crowdin.com/profile/nizamismidov4), [Notesuree](https://github.com/Notesuree)
@@ -102,356 +105,40 @@ letting me port some (or most) of new changes to legacy _kbuild_ flavor.
 - **Ukrainian:** thanks to [Avin](https://crowdin.com/profile/avinateachip), [Michael Müller](https://crowdin.com/profile/xqzme1337), [NiXT0y](https://crowdin.com/profile/nixt0y), [Crayz310](https://github.com/Crayz310) 
 - **Vietnamese:** thanks to [teaminh](https://crowdin.com/profile/teaminh)
 
-## 📲 Installation
-[<img src="./assets/images/getItGithub.png" alt="GitHub" height="80">](https://github.com/knighthat/RiMusic/releases/tag/weekly-kbuild)
 
-## 🤝 Contributing
-**Pull requests are welcome**
-- If you want:
-    - to **develop new functions** or **fix a bug**, fork the repository, send a pull request.
-    - to **translate** or **improve a translation** read the section Translations
+# 📲 Installation
+
+[![Get it on Github](./assets/get-it-on/GitHub.png)](https://github.com/knighthat/RiMusic/releases/latest)
+[![Get it on Obtainium](./assets/get-it-on/Obtainium.png)](http://apps.obtainium.imranr.dev/redirect.html?r=obtainium://app/%7B%22id%22%3A%20%22me.knighthat.kreate%22%2C%20%22url%22%3A%20%22https%3A%2F%2Fgithub.com%2Fknighthat%2FKreate%22%2C%20%22author%22%3A%20%22knighthat%22%2C%20%22name%22%3A%20%22Kreate%22%2C%20%22preferredApkIndex%22%3A%200%2C%20%22additionalSettings%22%3A%20%22%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22filterReleaseTitlesByRegEx%5C%22%3A%5C%22%5C%22%2C%5C%22filterReleaseNotesByRegEx%5C%22%3A%5C%22%5C%22%2C%5C%22verifyLatestTag%5C%22%3Atrue%2C%5C%22sortMethodChoice%5C%22%3A%5C%22date%5C%22%2C%5C%22useLatestAssetDateAsReleaseDate%5C%22%3Atrue%2C%5C%22releaseTitleAsVersion%5C%22%3Afalse%2C%5C%22trackOnly%5C%22%3Afalse%2C%5C%22versionExtractionRegEx%5C%22%3A%5C%22%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%5C%22%2C%5C%22versionDetection%5C%22%3Atrue%2C%5C%22releaseDateAsVersion%5C%22%3Afalse%2C%5C%22useVersionCodeAsOSVersion%5C%22%3Afalse%2C%5C%22apkFilterRegEx%5C%22%3A%5C%22.*-minified.*%5C%22%2C%5C%22invertAPKFilter%5C%22%3Afalse%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22appName%5C%22%3A%5C%22Kreate%5C%22%2C%5C%22appAuthor%5C%22%3A%5C%22Knight%20Hat%5C%22%2C%5C%22shizukuPretendToBeGooglePlay%5C%22%3Afalse%2C%5C%22allowInsecure%5C%22%3Afalse%2C%5C%22exemptFromBackgroundUpdates%5C%22%3Afalse%2C%5C%22skipUpdateNotifications%5C%22%3Afalse%2C%5C%22about%5C%22%3A%5C%22%5C%22%2C%5C%22refreshBeforeDownload%5C%22%3Afalse%7D%22%7D%0A)
+[![Get it on F-Droid](./assets/get-it-on/F-Droid.png)](https://f-droid.org/packages/me.knighthat.kreate)
+[![Get it on OpenApk](./assets/get-it-on/OpenAPK.png)](https://www.openapk.net/kreate/me.knighthat.kreate/)
+[![Get it on AndroidFreeware](./assets/get-it-on/AndroidFreeware.png)](https://www.androidfreeware.net/download-kreate-apk.html)
 
 
-### 🔤 Translations
+# 🤝 Contributing
 
-> Currently unavailable!
+## To improve functionalities
 
-### 🤝 **Developer / Designer that contribute:**
+> Pull requests are welcome
 
-<table>
-<tr>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/fast4x>
-            <img src=https://avatars.githubusercontent.com/u/1484476?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Rino Russo/>
-            <br />
-            <sub style="font-size:14px"><b>Rino Russo</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/vfsfitvnm>
-            <img src=https://avatars.githubusercontent.com/u/46219656?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=vfsfitvnm/>
-            <br />
-            <sub style="font-size:14px"><b>vfsfitvnm</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/aneesh1122>
-            <img src=https://avatars.githubusercontent.com/u/45353488?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=aneesh1122/>
-            <br />
-            <sub style="font-size:14px"><b>aneesh1122</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/knighthat>
-            <img src=https://avatars.githubusercontent.com/u/68310158?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Knight Hat/>
-            <br />
-            <sub style="font-size:14px"><b>Knight Hat</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/twistios>
-            <img src=https://avatars.githubusercontent.com/u/54811436?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=twistios/>
-            <br />
-            <sub style="font-size:14px"><b>twistios</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/martkol>
-            <img src=https://avatars.githubusercontent.com/u/55714786?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=martkol/>
-            <br />
-            <sub style="font-size:14px"><b>martkol</b></sub>
-        </a>
-    </td>
-</tr>
-<tr>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/ikanakova>
-            <img src=https://avatars.githubusercontent.com/u/38765251?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=ikanakova/>
-            <br />
-            <sub style="font-size:14px"><b>ikanakova</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/NEVARLeVrai>
-            <img src=https://avatars.githubusercontent.com/u/63956787?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=NΞVΛR/>
-            <br />
-            <sub style="font-size:14px"><b>NΞVΛR</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/Abhinavreddy-B>
-            <img src=https://avatars.githubusercontent.com/u/98270503?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Abhinav Reddy Boddu/>
-            <br />
-            <sub style="font-size:14px"><b>Abhinav Reddy Boddu</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/jzitnik-dev>
-            <img src=https://avatars.githubusercontent.com/u/72742578?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Jakub Žitník/>
-            <br />
-            <sub style="font-size:14px"><b>Jakub Žitník</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/OrangeZXZ>
-            <img src=https://avatars.githubusercontent.com/u/104271365?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=OrangeZXZ/>
-            <br />
-            <sub style="font-size:14px"><b>OrangeZXZ</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/siggi1984>
-            <img src=https://avatars.githubusercontent.com/u/103368536?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=siggi1984/>
-            <br />
-            <sub style="font-size:14px"><b>siggi1984</b></sub>
-        </a>
-    </td>
-</tr>
-<tr>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/DanielSevillano>
-            <img src=https://avatars.githubusercontent.com/u/68847306?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Daniel/>
-            <br />
-            <sub style="font-size:14px"><b>Daniel</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/KyNarec>
-            <img src=https://avatars.githubusercontent.com/u/113847208?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=KyNarec/>
-            <br />
-            <sub style="font-size:14px"><b>KyNarec</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/coolcarp>
-            <img src=https://avatars.githubusercontent.com/u/76832747?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=coolcarp/>
-            <br />
-            <sub style="font-size:14px"><b>coolcarp</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/kaanelloed>
-            <img src=https://avatars.githubusercontent.com/u/11068249?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=David/>
-            <br />
-            <sub style="font-size:14px"><b>David</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/S0nter>
-            <img src=https://avatars.githubusercontent.com/u/108224581?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Sonter/>
-            <br />
-            <sub style="font-size:14px"><b>Sonter</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/AnnNaserNabil>
-            <img src=https://avatars.githubusercontent.com/u/16422192?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Ann Naser Nabil/>
-            <br />
-            <sub style="font-size:14px"><b>Ann Naser Nabil</b></sub>
-        </a>
-    </td>
-</tr>
-<tr>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/DarkCrypt>
-            <img src=https://avatars.githubusercontent.com/u/121076677?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=DarkCrypt/>
-            <br />
-            <sub style="font-size:14px"><b>DarkCrypt</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/muhaaliss>
-            <img src=https://avatars.githubusercontent.com/u/102979224?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Muha Aliss/>
-            <br />
-            <sub style="font-size:14px"><b>Muha Aliss</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/sayyid5416>
-            <img src=https://avatars.githubusercontent.com/u/78584556?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Sayyid/>
-            <br />
-            <sub style="font-size:14px"><b>Sayyid</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/bbyeen>
-            <img src=https://avatars.githubusercontent.com/u/80675742?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Matt/>
-            <br />
-            <sub style="font-size:14px"><b>Matt</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/sharunkumar>
-            <img src=https://avatars.githubusercontent.com/u/715417?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Sharun/>
-            <br />
-            <sub style="font-size:14px"><b>Sharun</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/leoheitmannruiz>
-            <img src=https://avatars.githubusercontent.com/u/148111793?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Leo Heitmann Ruiz/>
-            <br />
-            <sub style="font-size:14px"><b>Leo Heitmann Ruiz</b></sub>
-        </a>
-    </td>
-</tr>
-<tr>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/KalyaSc>
-            <img src=https://avatars.githubusercontent.com/u/95717211?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=KalyaSc/>
-            <br />
-            <sub style="font-size:14px"><b>KalyaSc</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/Bnyro>
-            <img src=https://avatars.githubusercontent.com/u/82752168?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Bnyro/>
-            <br />
-            <sub style="font-size:14px"><b>Bnyro</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/25huizengek1>
-            <img src=https://avatars.githubusercontent.com/u/50515369?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=25huizengek1/>
-            <br />
-            <sub style="font-size:14px"><b>25huizengek1</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/wispl>
-            <img src=https://avatars.githubusercontent.com/u/108438586?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=wispl/>
-            <br />
-            <sub style="font-size:14px"><b>wispl</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/Craeckie>
-            <img src=https://avatars.githubusercontent.com/u/5006444?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Craeckie/>
-            <br />
-            <sub style="font-size:14px"><b>Craeckie</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/offa>
-            <img src=https://avatars.githubusercontent.com/u/8887756?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=offa/>
-            <br />
-            <sub style="font-size:14px"><b>offa</b></sub>
-        </a>
-    </td>
-</tr>
-<tr>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/lrusso96>
-            <img src=https://avatars.githubusercontent.com/u/26090639?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Luigi Russo/>
-            <br />
-            <sub style="font-size:14px"><b>Luigi Russo</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/locxter>
-            <img src=https://avatars.githubusercontent.com/u/54595101?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Luca Schultz/>
-            <br />
-            <sub style="font-size:14px"><b>Luca Schultz</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/davidsalido>
-            <img src=https://avatars.githubusercontent.com/u/46091673?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=davidsalido/>
-            <br />
-            <sub style="font-size:14px"><b>davidsalido</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/ARBoyGo>
-            <img src=https://avatars.githubusercontent.com/u/69381592?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=ARBoyGo/>
-            <br />
-            <sub style="font-size:14px"><b>ARBoyGo</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/Surendrajat>
-            <img src=https://avatars.githubusercontent.com/u/11215000?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Surendrajat/>
-            <br />
-            <sub style="font-size:14px"><b>Surendrajat</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/sriio>
-            <img src=https://avatars.githubusercontent.com/u/8983976?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Sylvain Rio/>
-            <br />
-            <sub style="font-size:14px"><b>Sylvain Rio</b></sub>
-        </a>
-    </td>
-</tr>
-<tr>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/0x5h31d0n>
-            <img src=https://avatars.githubusercontent.com/u/63775224?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Sheldon Menezes/>
-            <br />
-            <sub style="font-size:14px"><b>Sheldon Menezes</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/roklc>
-            <img src=https://avatars.githubusercontent.com/u/142526268?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Rokic/>
-            <br />
-            <sub style="font-size:14px"><b>Rokic</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/RohanTemgire>
-            <img src=https://avatars.githubusercontent.com/u/56552357?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=RohanTemgire/>
-            <br />
-            <sub style="font-size:14px"><b>RohanTemgire</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/Poussinou>
-            <img src=https://avatars.githubusercontent.com/u/19646549?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Poussinou/>
-            <br />
-            <sub style="font-size:14px"><b>Poussinou</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/ov1d1u>
-            <img src=https://avatars.githubusercontent.com/u/1385202?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Ovidiu D. Nițan/>
-            <br />
-            <sub style="font-size:14px"><b>Ovidiu D. Nițan</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/iscle>
-            <img src=https://avatars.githubusercontent.com/u/8018823?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Iscle/>
-            <br />
-            <sub style="font-size:14px"><b>Iscle</b></sub>
-        </a>
-    </td>
-</tr>
-<tr>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/TheRedCyclops>
-            <img src=https://avatars.githubusercontent.com/u/76230780?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=TheRedCyclops/>
-            <br />
-            <sub style="font-size:14px"><b>TheRedCyclops</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 90.0; height: 90.0">
-        <a href=https://github.com/eddisch>
-            <img src=https://avatars.githubusercontent.com/u/73175017?v=4 width="60;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Ed/>
-            <br />
-            <sub style="font-size:14px"><b>Ed</b></sub>
-        </a>
-    </td>
-</tr>
-</table>
+To **develop new functions** or **fix a bug**, fork the repository, open a pull request.
 
-## 🫂 Acknowledgements
-- [**ViMusic**](https://github.com/vfsfitvnm/ViMusic)
-- [**RiMusic** - Original](https://github.com/fast4x/RiMusic)
-- **RiMusic current Logo Design from** [jaimtres](https://github.com/jaimtres)
-- **RiMusic previous Logo, many current icons from** [@ikanakova](https://github.com/ikanakova)
-- **RiMusic Website, other features from** [JZITNIK-github](https://github.com/JZITNIK-github), [martkol](https://github.com/martkol)
-- **RiMusic New player, lyrics layouts from** [aneesh1122](https://github.com/aneesh1122)
+For more details, please refer to [the documentation](https://kreate.knighthat.me/dev/getting_started).
+
+## To translate app
+
+To **translate** or **improve a translation**, please wait for an option to be available in near future.
+
+## To write documentation
+
+To help others understand the app, please visit [knighthat/Kreate-docs](https://github.com/knighthat/Kreate-docs) repository.
+
+
+# 🫂 Acknowledgements
+
+- [**RiMusic**](https://github.com/fast4x/RiMusic)
+- RiMusic previous Logo, many current icons from [jaimtres](https://github.com/jaimtres)
+- Player designed by [aneesh1122](https://github.com/aneesh1122)
 - [**YouTube-Internal-Clients**](https://github.com/zerodytrash/YouTube-Internal-Clients): A python script that discovers hidden YouTube API clients. Just a research project.
 - [**Ionicons**](https://github.com/ionic-team/ionicons): Premium hand-crafted icons built by Ionic, for Ionic apps, web apps everywhere.
 - [**FlatIcon.com**](https://www.flaticon.com/): Download Free Icons, Stickers for your projects. Resources made by, for designers.
@@ -461,7 +148,7 @@ letting me port some (or most) of new changes to legacy _kbuild_ flavor.
 - [**HypnoticCanvas**](https://mikepenz.github.io/HypnoticCanvas/): A shader modifier for Compose Multiplatform / Jetpack Compose
 
 
-## ⚠️ Disclaimer
+# ⚠️ Disclaimer
 
 This project is built on top of [RiMusic](https://github.com/fast4x/RiMusic) but has no relation to the original author.
 Furthermore, its contents are not affiliated with, funded, authorized, endorsed by, or in any way associated with YouTube, 
