@@ -1,3 +1,30 @@
+# March 28th 2025
+
+- Fix total play time reset after playback
+- Fix new playlist dialog didn't close after confirm
+- Fix empty playlist didn't show up in "Library" tab 
+
+# March 27th 2025
+
+- App is now available on more stores
+
+# March 26th 2025
+
+- Folders on "On Device" section is back
+- Fix crash when deleting song(s) from a playlist
+
+# March 25th 2025
+
+- Fix crash when importing database
+
+# March 24th 2025
+
+- Fix crash when search for previously used term
+
+# March 23rd 2025
+
+- Fix #71
+
 # March 22nd 2025
 
 - Slight rework on `History` tab
